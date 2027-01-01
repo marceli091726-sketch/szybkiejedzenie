@@ -129,3 +129,13 @@ header .wrap{height:70px}.logo{font-size:21px;gap:5px}.logo svg{width:32px}heade
 .document a{display:inline}
 .document blockquote{padding:18px;background:#f9efd9}
 @media print{.document>a{display:none}.document h2{break-after:avoid}.document p{orphans:3;widows:3}}
+.purchase-info,.before-buy,.before-buy p{font-size:15px;line-height:1.55;color:#584b40}
+.purchase-info{margin-top:18px}
+.before-buy{margin-bottom:20px}
+.before-buy p{margin:8px 0}
+#kup .terms-link{margin-top:14px;display:inline-block}
+.purchase-info a,.before-buy a,.rights a{display:inline;color:#942615;text-decoration:underline;text-underline-offset:3px}
+.rights{max-width:780px;padding:clamp(18px,4vw,36px);background:var(--paper);border-radius:18px;text-align:left;margin:32px auto;line-height:1.65}
+.rights p,#zakup li,.document li{font-size:16px;line-height:1.6}
+#zakup li,.document li{margin-bottom:10px}
+#zakup ul,.document ul{padding-left:22px}

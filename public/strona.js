@@ -38,7 +38,8 @@ function openTerms(){
  if(section?.matches('#zakup details'))section.open=true;
 }
 window.addEventListener('hashchange',openTerms);
-document.querySelectorAll('.footlinks a[href^="#"]').forEach(a=>{
- a.onclick=()=>{el(a.hash.slice(1)).open=true};
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+ const target=el(a.hash.slice(1));
+ if(target?.matches('details'))a.addEventListener('click',()=>{target.open=true});
 });
 openTerms();
