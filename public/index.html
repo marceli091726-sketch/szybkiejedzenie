@@ -14,7 +14,7 @@
 <header><div class="wrap">
 <a class="logo" href="#gora"><svg viewBox="0 0 50 50" aria-hidden="true"><path fill="#dc321d" stroke="none" d="M24 13C-5 4-5 48 24 47 53 49 55 5 24 13"/><path fill="#40622d" stroke="none" d="M23 13L16 2Q23 3 26 11L37 5 30 14 42 17 28 18 24 26 21 18 8 20 18 14 11 9Z"/><path stroke="white" d="M8 29q0-5 4-8"/></svg>Taste the World</a>
 <nav id="links"><a href="#ebook">O e-booku</a><a href="#plan">Co w środku?</a><a href="#podglad">Podgląd</a><a href="#faq">FAQ</a></nav>
-<a class="btn" href="#kup"><svg><use href="#bag"/></svg>Kup teraz</a>
+<a class="btn" data-buy><svg><use href="#bag"/></svg>Kup teraz</a>
 <button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button>
 </div></header>
 <main>
@@ -23,7 +23,7 @@
 <h1>Co dziś<br><i>na obiad?</i></h1>
 <h3>Cztery tygodnie z głowy.</h3>
 <p>Wracasz z pracy i nie wiesz, co ugotować? Masz już plan na 4 tygodnie, 20 szybkich przepisów dla jednej osoby i gotowe listy zakupów.</p>
-<div class="actions"><a href="#kup" class="btn">Kup teraz <span>→</span></a><a href="#podglad"><svg><use href="#book"/></svg>Zajrzyj do środka</a></div>
+<div class="actions"><a data-buy class="btn">Kup teraz <span>→</span></a><a href="#podglad"><svg><use href="#book"/></svg>Zajrzyj do środka</a></div>
 </div>
 <div class="art">
 <div class="cover"><img src="1.webp" alt="Okładka e-booka Co dziś na obiad? Cztery tygodnie z głowy" fetchpriority="high"></div>
@@ -53,16 +53,16 @@
 <section id="kup" class="soft"><div class="wrap block split"><div class="cover"><img src="1.webp" alt="Co dziś na obiad?"></div><div>
 <small>E-book • PDF • 34 strony</small><h2>Co dziś na obiad?<br><i>Cztery tygodnie z głowy</i></h2>
 <p>20 przepisów na jedną porcję, 4 tygodniowe listy zakupów, indeks czasów, plan awaryjny i arkusze do wydruku.</p>
-<h3 id="price">Cena do uzupełnienia (zł)</h3>
-<button class="btn" id="checkout"><svg><use href="#bag"/></svg>Kup teraz</button>
-<p class="delivery">Wersja demonstracyjna. Sprzedaż jest wyłączona. Sposób dostarczenia pliku po zakupie czeka na potwierdzenie.</p>
+<h3 id="price"></h3>
+<a class="btn" id="checkout" data-buy><svg><use href="#bag"/></svg>Kup teraz</a>
+<p class="delivery"></p>
 </div></div></section>
 <section class="wrap block" id="faq"><small>FAQ</small><h2>Częste <i>pytania</i></h2>
 <details><summary>Czy mogę czytać e-book na telefonie?</summary>Tak. To plik PDF, który otworzysz na telefonie, tablecie lub komputerze. Wystarczy przeglądarka lub czytnik PDF. Wydrukować możesz same arkusze.</details>
 <details><summary>Czy poradzę sobie, jeśli dopiero zaczynam gotować?</summary>Każdy przepis zawiera listę składników, potrzebny sprzęt i ponumerowane kroki. Na początek sprawdź kuskus po grecku. Wystarczą miska i czajnik.</details>
 <details><summary>Jak ugotować obiad dla dwóch osób?</summary>Podwój ilości z przepisu i listy zakupów. Jeśli masz małą patelnię, smaż partiami i dolicz kilka minut.</details>
 <details><summary>Co obejmuje podany czas?</summary>To orientacyjny czas przygotowania i gotowania. Zakupy, rozmrażanie i zmywanie trzeba zaplanować osobno.</details>
-<details><summary>Jak otrzymam e-book po zakupie?</summary><span class="delivery">Sprzedaż jest wyłączona. Informacja o dostępie do PDF-u pojawi się po skonfigurowaniu dostawy.</span></details>
+<details><summary>Jak otrzymam e-book po zakupie?</summary><span class="delivery"></span></details>
 </section></main>
 <footer><div class="wrap"><b>Taste the World</b><div id="legal"></div><a href="#gora">Wróć na górę ↑</a></div></footer>
 <dialog id="modal" aria-label="Podgląd"><form method="dialog"><button aria-label="Zamknij">×</button></form><div id="content"></div></dialog>

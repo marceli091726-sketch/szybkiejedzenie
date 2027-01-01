@@ -34,20 +34,15 @@ for(const [page,name] of [[2,'Spis treści'],[6,'Penne z białą fasolą'],[31,'
 }
 function https(url){try{return new URL(url).protocol==='https:'}catch{return false}}
 const {cenaPLN,koszyk,dostawa}=oferta;
-const priced=Number.isFinite(cenaPLN)&&cenaPLN>0;
-if(priced)el('price').textContent=cenaPLN.toLocaleString('pl-PL',{style:'currency',currency:'PLN'});
-if(https(koszyk)&&priced&&dostawa.trim()){
- document.querySelectorAll('.delivery').forEach(node=>node.textContent=dostawa);
- document.querySelectorAll('a[href="#kup"]').forEach(a=>a.href=koszyk);
- el('checkout').onclick=()=>location.assign(koszyk);
-}else{
- el('checkout').onclick=()=>show('<h3>Wersja demonstracyjna</h3><p>Sprzedaż jeszcze nie ruszyła.<br>Nie pobieramy żadnych opłat.</p>');
-}
+el('price').textContent=cenaPLN.toLocaleString('pl-PL',{style:'currency',currency:'PLN'});
+document.querySelectorAll('.delivery').forEach(node=>node.textContent=dostawa);
+document.querySelectorAll('[data-buy]').forEach(a=>a.href=koszyk);
 for(const [key,label] of Object.entries({sprzedawca:'Sprzedawca',kontakt:'Kontakt',regulaminURL:'Regulamin sklepu',prywatnoscURL:'Polityka prywatności',prawaKonsumentaURL:'Prawa konsumenta'})){
+ if(!oferta[key])continue;
  const link=key.endsWith('URL')&&https(oferta[key]);
  const node=document.createElement(link?'a':'div');
  if(link)node.href=oferta[key];
- node.textContent=label+(link?'':' – '+(oferta[key]||'do uzupełnienia'));
+ node.textContent=label+(link?'':' – '+oferta[key]);
  el('legal').append(node,document.createElement('br'));
  if(!link)el('legal').lastChild.remove();
 }

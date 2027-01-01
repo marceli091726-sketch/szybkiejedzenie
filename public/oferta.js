@@ -1,9 +1,7 @@
-// Wklej publiczny adres koszyka Naffy pomiędzy cudzysłowy.
-// Uzupełnij także cenę brutto oraz potwierdzony sposób dostawy.
 const oferta = {
-  koszyk: "",
-  cenaPLN: null,
-  dostawa: "",
+  koszyk: "https://www.naffy.io/marcel-cr4sn/szybkie-obiady-3td",
+  cenaPLN: 29.99,
+  dostawa: "Zakup i dostęp do e-booka w formacie PDF obsługuje Naffy.",
   sprzedawca: "",
   kontakt: "",
   regulaminURL: "",
