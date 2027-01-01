@@ -139,3 +139,6 @@ header .wrap{height:70px}.logo{font-size:21px;gap:5px}.logo svg{width:32px}heade
 .rights p,#zakup li,.document li{font-size:16px;line-height:1.6}
 #zakup li,.document li{margin-bottom:10px}
 #zakup ul,.document ul{padding-left:22px}
+#faq details{scroll-margin-top:24px;overflow-wrap:anywhere}
+#faq details p{font-size:16px}
+#faq .terms-link{display:inline}
