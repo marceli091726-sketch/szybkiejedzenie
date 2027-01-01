@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="848" viewBox="0 0 600 848">
+<defs>
+<pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path fill="#fff1d2" d="M0 0h40v40H0zM40 40h40v40H40z"/></pattern>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#ec4022"/><stop offset="1" stop-color="#ba190c"/></linearGradient>
+</defs>
+<path fill="url(#red)" d="M0 0h600v848H0z"/>
+<g fill="#fff5da" font-family="Georgia,serif" text-anchor="middle" font-weight="bold">
+<text x="300" y="65" font-family="sans-serif" font-size="18" letter-spacing="5">TASTE THE WORLD</text>
+<text x="300" y="193" font-size="125" letter-spacing="-6">Co dziś</text>
+<text x="300" y="306" font-size="119" font-style="italic" letter-spacing="-5">na obiad?</text>
+<text x="300" y="369" font-size="34" fill="#ffda74">Cztery tygodnie z głowy</text>
+</g>
+<g fill="none" stroke="#fff1d2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240 490q-17-16-2-34t2-32m57 55c-27-30 30-45 3-76m57 77q-15-16 0-33t1-26"/>
+<g transform="rotate(-8 300 550)">
+<path d="M269 536q0-49 61-30l4 24"/>
+<path fill="#fff1d2" d="M129 577Q292 461 471 577Z"/></g>
+<path d="M155 638c-87-60-104 29 3 28m283-28c87-60 104 29-3 28"/>
+<path fill="#fff1d2" d="M145 617h310l-16 92q-6 34-48 34H209q-42 0-48-34z"/>
+<path stroke="#cc2714" d="M187 642l9 54q2 11 15 13"/>
+<path stroke="#ffda74" d="M100 560l-27-19m47-12-10-31m380 7 28-29m-19 69 39-4"/>
+</g>
+<path fill="url(#grid)" d="M0 800h600v48H0zM0 760h600v40H0z" transform="translate(0 8)"/>
+</svg>

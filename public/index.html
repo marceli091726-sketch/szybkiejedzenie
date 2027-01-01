@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Co dziś na obiad? – Cztery tygodnie z głowy | Taste the World</title>
-<meta name="description" content="20 szybkich obiadów dla jednej osoby, 4 tygodniowe listy zakupów i plan awaryjny w jednym e-booku PDF. Zobacz przykładowy przepis.">
+<meta name="description" content="20 szybkich obiadów dla jednej osoby, 4 tygodniowe listy zakupów i plan awaryjny w jednym e-booku PDF. Zobacz arkusz planowania tygodnia.">
 <link rel="stylesheet" href="styl.css">
 <script defer src="oferta.js"></script><script defer src="strona.js"></script>
 <body id="gora">
@@ -23,10 +23,10 @@
 <h1>Co dziś<br><i>na obiad?</i></h1>
 <h3>Cztery tygodnie z głowy.</h3>
 <p>Wracasz z pracy i nie wiesz, co ugotować? Masz już plan na 4 tygodnie, 20 szybkich przepisów dla jednej osoby i gotowe listy zakupów.</p>
-<div class="actions"><a data-buy class="btn">Kup teraz <span>→</span></a><a href="#podglad"><svg><use href="#book"/></svg>Zajrzyj do środka</a></div>
+<div class="actions"><a data-buy class="btn">Kup teraz · <b data-price></b> <span>→</span></a><a href="#podglad"><svg><use href="#book"/></svg>Zobacz planer</a></div>
 </div>
 <div class="art">
-<div class="cover"><img src="1.webp" alt="Okładka e-booka Co dziś na obiad? Cztery tygodnie z głowy" fetchpriority="high"></div>
+<div class="cover"><img src="obiad.svg" alt="Ilustracja e-booka Co dziś na obiad? Cztery tygodnie z głowy" fetchpriority="high"></div>
 <div class="seal"><strong>20</strong>szybkich<br>obiadów</div>
 <svg class="rays" viewBox="0 0 70 60"><path d="M8 48l32 4M19 18l27 21M53 4l6 27"/></svg>
 <svg class="curl" viewBox="0 0 120 90"><path d="M4 4C-2 78 90 84 70 40S-4 96 114 66M96 54l19 12-14 19"/></svg>
@@ -37,29 +37,32 @@
 <div><svg viewBox="0 0 32 32"><path d="M2 4h4l4 17h16l4-12H8M10 15h18M15 10l1 11m6-11-1 11"/><circle cx="13" cy="27" r="2"/><circle cx="24" cy="27" r="2"/></svg>4 listy zakupów</div>
 <div><svg><use href="#book"/></svg>34 strony PDF</div>
 </div></div>
-<section class="wrap block" id="plan"><small>Co w środku?</small><h2>Twój plan na <i>cztery tygodnie</i></h2>
-<p>Od poniedziałku do piątku masz po jednym przepisie na dzień. Wybierz tydzień, sprawdź zapasy i zabierz do sklepu jedną wspólną listę.</p>
-<div id="weeks"></div></section>
-<section class="soft"><div class="wrap block split">
-<div><small>Kuchnia po pracy</small><h2>Masz kwadrans<br>i pustkę <i>w głowie?</i></h2><p>Kiedy gotujesz tylko dla siebie, łatwo utknąć między przeglądaniem przepisów a sprawdzaniem, czego jeszcze brakuje w lodówce. Tutaj od razu widzisz czas, sprzęt i ilości na jedną porcję.</p></div>
-<div class="tips"><h3>Wracasz później niż zwykle?</h3><p>Otwórz indeks według czasu na stronie 29. Kliknij wrapy z hummusem i przejdź prosto do przepisu na 10–15 minut.</p>
-<h3>W sklepie zabrakło tortilli?</h3><p>Plan awaryjny podpowie, jak zmienić danie. Nałóż hummus na pieczywo, a pokrojone warzywa podaj obok.</p>
-<h3>Zostało Ci pół opakowania fety?</h3><p>W karcie zakupów wpisz, ile masz i ile potrzebujesz na cały tydzień. Na listę trafi tylko brakująca ilość.</p></div></div></section>
-<section class="wrap block" id="podglad"><small>Fragment e-booka</small><h2>Zajrzyj <i>do środka</i></h2>
-<p>Kliknij wybraną stronę, żeby ją powiększyć.</p>
-<div id="samples"></div>
-<p>W pełnym PDF-ie znajdziesz też zasady bezpiecznego przechowywania jedzenia, kartę zakupów do wydruku i miejsce na podsumowanie tygodnia.</p>
-</section>
-<section id="kup" class="soft"><div class="wrap block split"><div class="cover"><img src="1.webp" alt="Co dziś na obiad?"></div><div>
+<section class="wrap block" id="plan">
+<small>Co w środku?</small>
+<h2>Jeden plan na <i>pięć wieczorów</i></h2>
+<p>Wybierz jeden z czterech tygodni. Od poniedziałku do piątku masz zaplanowany obiad, a składniki na wszystkie pięć dni znajdziesz na jednej liście.</p>
+<div class="steps">
+<article><strong>01</strong><h3>Przed zakupami</h3><p>Sprawdź, co masz w kuchni. W karcie zakupów odejmiesz zapasy od potrzebnych ilości i zapiszesz, ile dokupić.</p></article>
+<article><strong>02</strong><h3>Po pracy</h3><p>Kliknij wybrany dzień w PDF-ie. Zobaczysz ilości na jedną porcję, potrzebny sprzęt i kolejne kroki przygotowania.</p></article>
+<article><strong>03</strong><h3>Gdy plany się zmienią</h3><p>Masz tylko kwadrans? Skorzystaj z indeksu według czasu. Jeśli brakuje składnika, zajrzyj do planu awaryjnego.</p></article>
+</div></section>
+<section class="soft" id="podglad"><div class="wrap block split">
+<button data-plan aria-label="Powiększ arkusz planowania tygodnia"><img src="31.webp" alt="Arkusz Twój tydzień po pracy" loading="lazy"></button>
+<div><small>Arkusz do wydruku</small><h2>Tydzień w <i>Twoim rytmie</i></h2>
+<p>We wtorek wracasz późno, a w czwartek jesz poza domem? Zapisz godziny powrotu, wybierz krótszy przepis na wtorek i pomiń czwartek przed zakupami.</p>
+<p>W planerze zaznaczysz też, co zużyć najpierw i kiedy wyjąć produkty z zamrażarki.</p>
+<button class="preview" data-plan><svg><use href="#book"/></svg>Powiększ planer</button></div>
+</div></section>
+<section id="kup" class="soft"><div class="wrap block split"><div class="cover"><img src="obiad.svg" alt="Co dziś na obiad?"></div><div>
 <small>E-book • PDF • 34 strony</small><h2>Co dziś na obiad?<br><i>Cztery tygodnie z głowy</i></h2>
 <p>20 przepisów na jedną porcję, 4 tygodniowe listy zakupów, indeks czasów, plan awaryjny i arkusze do wydruku.</p>
-<h3 id="price"></h3>
+<h3 id="price" data-price></h3>
 <a class="btn" id="checkout" data-buy><svg><use href="#bag"/></svg>Kup teraz</a>
 <p class="delivery"></p>
 </div></div></section>
 <section class="wrap block" id="faq"><small>FAQ</small><h2>Częste <i>pytania</i></h2>
 <details><summary>Czy mogę czytać e-book na telefonie?</summary>Tak. To plik PDF, który otworzysz na telefonie, tablecie lub komputerze. Wystarczy przeglądarka lub czytnik PDF. Wydrukować możesz same arkusze.</details>
-<details><summary>Czy poradzę sobie, jeśli dopiero zaczynam gotować?</summary>Każdy przepis zawiera listę składników, potrzebny sprzęt i ponumerowane kroki. Na początek sprawdź kuskus po grecku. Wystarczą miska i czajnik.</details>
+<details><summary>Czy poradzę sobie, jeśli dopiero zaczynam gotować?</summary>Każdy przepis zawiera listę składników, potrzebny sprzęt i ponumerowane kroki. Na początku e-booka znajdziesz też wskazówki dotyczące porcji, miarek i przechowywania produktów.</details>
 <details><summary>Jak ugotować obiad dla dwóch osób?</summary>Podwój ilości z przepisu i listy zakupów. Jeśli masz małą patelnię, smaż partiami i dolicz kilka minut.</details>
 <details><summary>Co obejmuje podany czas?</summary>To orientacyjny czas przygotowania i gotowania. Zakupy, rozmrażanie i zmywanie trzeba zaplanować osobno.</details>
 <details><summary>Jak otrzymam e-book po zakupie?</summary><span class="delivery"></span></details>
