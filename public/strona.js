@@ -12,6 +12,7 @@ function show(html){
  el('modal').showModal();
  el('modal').scrollTop=0;
 }
+el('closeModal').onclick=()=>el('modal').close();
 el('modal').onclick=e=>{if(e.target===el('modal'))el('modal').close()};
 const days=['Poniedziałek','Wtorek','Środa','Czwartek','Piątek'];
 const plans=[
